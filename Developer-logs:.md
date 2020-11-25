@@ -1,7 +1,11 @@
 Repo master: Troy
+
 Build master: Brenna
+
 Architect: Rich
+
 Schedule master: Troy
+
 Document boss: Brenna, Troy
 
 November 2:
