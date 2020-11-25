@@ -1,3 +1,9 @@
+Repo master: Troy
+Build master: Brenna
+Architect: Rich
+Schedule master: Troy
+Document boss: Brenna, Troy
+
 November 2:
 -	Expand project 1 to be an “app for explorers”
 -	Have page that uses project 1’s functionality
