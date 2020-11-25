@@ -2,6 +2,7 @@ November 2:
 -	Expand project 1 to be an “app for explorers”
 -	Have page that uses project 1’s functionality
 -	Website (Brenna will probably focus on this)
+
 November 8:
 -	Logos for website created (they look sweet!)
 -	Rich Idea: Potential future expansion into ‘social media platform for bicyclists, outdoor enthusiasts’
@@ -11,6 +12,7 @@ o	‘Plan Your Route’
 o	‘About Your Route’
 	Display various info to the user from a GPX file that’s selected from the user’s computer
 o	If Time: Database for saving past routes, logins, making it pretty.
+
 November 13:
 -	Start working on landing page, sign-out options
 -	“Plan my route” page info will contain:
@@ -21,14 +23,17 @@ o	Easy expansion for more data
 -	Widgets?
 o	Probably would be a really good idea to show the actual map when you enter in the route.
 -	Optimization for gpx file information is going really well. Takes about 30 minutes on the big test file, down from about 2-3 hours.
+
 November 16:
 -	Troy pushed ‘Plan Your Route’ functions
 o	Minor bugs with weather, not sure why. It works, but only shows weather at start point, not whole area of the route
 -	Brenna working on combining code for use in the website
 -	Rich, extract more data from gpx (speed, possibly calories burned?)
+
 November 20:
 -	Looking like Widgets will not be possible for our MVP.
 -	Rich and Troy all done with backend functions, weekend for Brenna to merge everything (she’s travelling on Tuesday, so everything will most likely be done by Monday)
+
 November 23:
 -	Final push complete!
 -	Features with our MVP for project 2:
