@@ -1,7 +1,9 @@
 NEW USER
+
 If you do no have an account please click on sign up and enter a unique user name and password.
 
 EXISTING USER
+
 Login with your unique user name and password.
 
 USAGE
